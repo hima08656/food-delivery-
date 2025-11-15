@@ -1,0 +1,192 @@
+import { Button } from "@/components/ui/button";
+import vegPizza from "@/assets/veg-pizza.jpg";
+import pepperoniPizza from "@/assets/pepperoni-pizza.jpg";
+import nonVegPizza from "@/assets/non-veg-pizza.jpg";
+import pizzaHero from "@/assets/pizza-hero.jpg";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      {/* Navbar Section */}
+      <nav className="flex items-center justify-between px-8 py-4 bg-primary shadow-md">
+        <div className="flex items-center gap-12">
+          <h1 className="text-2xl font-bold text-primary-foreground">Domino's Pizza</h1>
+          <div className="hidden md:flex items-center gap-6">
+            <a href="#menu" className="text-sm text-primary-foreground hover:opacity-80 transition-opacity">OUR MENU</a>
+            <a href="#stores" className="text-sm text-primary-foreground hover:opacity-80 transition-opacity">DOMINO'S STORES</a>
+            <a href="#gift" className="text-sm text-primary-foreground hover:opacity-80 transition-opacity">GIFT CARD</a>
+            <a href="#corporate" className="text-sm text-primary-foreground hover:opacity-80 transition-opacity">CORPORATE ENQUIRY</a>
+            <a href="#contact" className="text-sm text-primary-foreground hover:opacity-80 transition-opacity">CONTACT</a>
+          </div>
+        </div>
+        <Button className="bg-secondary hover:bg-secondary/90 text-secondary-foreground font-semibold">
+          Download App
+        </Button>
+      </nav>
+
+      {/* Top Section - Pizza Categories */}
+      <section className="py-16 px-8">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-center mb-4 text-foreground">Order</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+            {/* Veg Pizza Card */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+              <div className="h-48 overflow-hidden">
+                <img src={vegPizza} alt="Veg Pizza" className="w-full h-full object-cover" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold mb-3 text-card-foreground">VEG PIZZA</h3>
+                <p className="text-muted-foreground mb-4">
+                  A delight for veggie lovers! Choose from our wide range of delicious vegetarian pizzas, it's softer and tastier.
+                </p>
+                <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  VIEW ALL
+                </Button>
+              </div>
+            </div>
+
+            {/* Pizza Mania Card */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+              <div className="h-48 overflow-hidden">
+                <img src={pepperoniPizza} alt="Pizza Mania" className="w-full h-full object-cover" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold mb-3 text-card-foreground">OUR MENU</h3>
+                <p className="text-muted-foreground mb-4">
+                  Indulge into mouth-watering taste of Pizza mania range, perfect answer to all your food cravings.
+                </p>
+                <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  VIEW ALL
+                </Button>
+              </div>
+            </div>
+
+            {/* Non-Veg Pizza Card */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+              <div className="h-48 overflow-hidden">
+                <img src={nonVegPizza} alt="Non-Veg Pizza" className="w-full h-full object-cover" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold mb-3 text-card-foreground">OUR MENU</h3>
+                <p className="text-muted-foreground mb-4">
+                  Choose your favourite non-veg pizzas from the Domino's Pizza menu. Get fresh non-veg pizza with your choice of crusts & toppings.
+                </p>
+                <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  VIEW ALL
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Second Row - Pizza Categories */}
+      <section className="py-8 px-8 bg-muted/30">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Veg Pizza Card */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+              <div className="h-48 overflow-hidden">
+                <img src={vegPizza} alt="Veg Pizza" className="w-full h-full object-cover" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold mb-3 text-card-foreground">VEG PIZZA</h3>
+                <p className="text-muted-foreground mb-4">
+                  A delight for veggie lovers! Choose from our wide range of delicious vegetarian pizzas, it's softer and tastier.
+                </p>
+                <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  VIEW ALL
+                </Button>
+              </div>
+            </div>
+
+            {/* Pizza Mania Card */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+              <div className="h-48 overflow-hidden">
+                <img src={pepperoniPizza} alt="Pizza Mania" className="w-full h-full object-cover" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold mb-3 text-card-foreground">OUR MENU</h3>
+                <p className="text-muted-foreground mb-4">
+                  Indulge into mouth-watering taste of Pizza mania range, perfect answer to all your food cravings.
+                </p>
+                <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  VIEW ALL
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Mid Section - Grid Layout */}
+      <section className="py-16 px-8 bg-background">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[1, 2, 3, 4].map((item) => (
+              <div key={item} className="bg-card rounded-lg p-6 text-center shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-shadow">
+                <div className="w-24 h-24 mx-auto mb-4 rounded-full overflow-hidden">
+                  <img src={pizzaHero} alt="Pizza" className="w-full h-full object-cover" />
+                </div>
+                <h3 className="text-xl font-bold mb-2 text-card-foreground">OUR MENU</h3>
+                <p className="text-sm text-muted-foreground mb-4">
+                  Explore our range of delicious Pizzas, delivered in 30 minutes.
+                </p>
+                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
+                  DISCOVER PIZZA
+                </Button>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Bottom Section - App Download & Offers */}
+      <section className="py-16 px-8 bg-gradient-to-r from-primary to-primary/80">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            {/* App Download */}
+            <div className="text-primary-foreground">
+              <h2 className="text-3xl font-bold mb-4">Unlock Exclusive Offers</h2>
+              <p className="text-lg mb-6 opacity-90">
+                For lightning fast ordering experience download the Domino's app
+              </p>
+              <div className="flex gap-4">
+                <Button className="bg-background text-foreground hover:bg-background/90">
+                  Google Play
+                </Button>
+                <Button className="bg-background text-foreground hover:bg-background/90">
+                  App Store
+                </Button>
+              </div>
+            </div>
+
+            {/* Everyday Value */}
+            <div className="bg-card rounded-lg p-8 shadow-[var(--shadow-card)]">
+              <h3 className="text-2xl font-bold mb-6 text-card-foreground text-center">EVERYDAY VALUE</h3>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="text-center p-6 bg-secondary rounded-lg">
+                  <div className="text-4xl font-bold text-secondary-foreground mb-2">₹299</div>
+                  <div className="text-sm text-secondary-foreground">2 PIZZAS</div>
+                </div>
+                <div className="text-center p-6 bg-accent rounded-lg">
+                  <div className="text-4xl font-bold text-accent-foreground mb-2">₹199</div>
+                  <div className="text-sm text-accent-foreground">1 PIZZA</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-foreground text-background py-8 px-8">
+        <div className="max-w-7xl mx-auto text-center">
+          <p className="text-sm opacity-80">© 2024 Domino's Pizza. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default Index;
